@@ -4,7 +4,7 @@ In order to create a post, you need a GitHub account. If you don't have that, [c
 
 Once you have your account, you should poke us on #technical_blog to ensure that you are invited to the [Coveo](github.com/Coveo) GitHub organization.
 
-After that, all you need is to fork this repo!
+After that, all you need is to [fork this repo](https://github.com/Coveo/coveo.github.io/fork)!
 
 ## Creating a blog post
 
