@@ -45,7 +45,9 @@ If this is your first post, please make sure that your commit includes a picture
 
 After this header, you can start writing your blog post!
 
-The format used is [Markdown](http://en.wikipedia.org/wiki/Markdown). You can use GitHub's builtin Preview feature to see what your post might look like once it is pushed. You also **must** include the `<!-- more -->` tag within your blog post. The text before this separator will be used as an excerpt.
+The format used is [Markdown](http://en.wikipedia.org/wiki/Markdown). You can use GitHub's builtin Preview feature to see what your post might look like once it is pushed. 
+
+You also **must** include the `<!-- more -->` tag within your blog post. The text before this separator will be used as an excerpt.
 
 Once your blog post is written, your image is uploaded and both are commited to your fork, you must create a pull request.
 
