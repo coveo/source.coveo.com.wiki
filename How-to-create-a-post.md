@@ -18,11 +18,14 @@ layout: post
 
 title: "POST_TITLE"
 
+tags: [Tag 1, Tag 2, Tag3]
+
 author:
   name: FULL_NAME
   bio: JOB_TITLE
   twitter: TWITTER_HANDLE
   image: LINK_TO_IMAGE
+
 ---
 ```
 
@@ -33,11 +36,14 @@ layout: post
 
 title: "Better unit test assertions in Java"
 
+tags: [JavaScript Search Framework, Web Pages Connector, Jekyll]
+
 author:
   name: Guillaume Simard
   bio: Team Lead, UA
   twitter: guisim
   image: guisim.jpg
+
 ---
 ```
 
