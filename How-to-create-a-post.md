@@ -55,6 +55,10 @@ The format used is [Markdown](http://en.wikipedia.org/wiki/Markdown). You can us
 
 You also **must** include the `<!-- more -->` tag within your blog post. The text before this separator will be used as an excerpt.
 
-Once your blog post is written, your image is uploaded and both are commited to your fork, you must create a pull request.
+Once your blog post is written, your image is uploaded and both are committed to your fork, you must create a pull request.
 
+## Seeing your blog post
+After you've done your first commit to your fork, the github page will be regenerated. You can browse your fork on your-github-username.github.io/source.coveo.com.
+
+## That's it!
 When your pull request is merged within this repository, your blog post will be available on [source.coveo.com](http://source.coveo.com).
