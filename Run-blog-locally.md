@@ -21,4 +21,4 @@ It should display:
 Server address: http://127.0.0.1:4000/
 Server running... press ctrl-c to stop.
 ```
-The blog is available at http://127.0.0.1:4000/
+The blog is available at http://localhost:4000/
